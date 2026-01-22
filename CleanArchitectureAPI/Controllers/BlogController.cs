@@ -20,5 +20,11 @@ namespace CleanArchitectureAPI.Controllers
             var items = _blogServices.GetAllItem();
             return Ok(items);
         }
+        [HttpPost("AddItem")]
+        public IActionResult AddItem([FromBody] CleanArchitecture.Domain.Entities.Blog blog)
+        {
+            _blogServices.AddItem(blog);
+            return Ok();
+        }
     }
 }

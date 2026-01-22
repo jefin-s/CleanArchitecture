@@ -19,5 +19,11 @@ namespace CleanArchitecture.Application.Services
         {
             return (_blogRepository.GetAllItem());
         }
+        public void AddItem(Blog blog)
+        {
+            _blogRepository.AddItem(blog);
+
+
+        }
     }
 }

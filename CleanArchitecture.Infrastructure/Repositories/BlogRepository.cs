@@ -22,5 +22,11 @@ namespace CleanArchitecture.Infrastructure.Repositories
             return (_blogdbcontext.Blogs.ToList());
 
         }
+        public void AddItem(Blog blog)
+
+        {
+            _blogdbcontext.Blogs.Add(blog);
+            _blogdbcontext.SaveChanges();
+        }
     }
 }

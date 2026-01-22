@@ -9,6 +9,10 @@ namespace CleanArchitecture.Domain.Interface
 {
     public interface IBlogRepository
     {
+      
+       
         List<Blog> GetAllItem();
+        void AddItem(Blog blog);
+        
     }
 }
