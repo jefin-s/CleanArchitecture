@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace CleanArchitecture.Application.Services
+namespace CleanArchitecture.Application.Interfaces
 {
     public interface IBlogServices
     { 

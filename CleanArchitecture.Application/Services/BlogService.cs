@@ -1,4 +1,5 @@
-﻿using CleanArchitecture.Domain.Entities;
+﻿using CleanArchitecture.Application.Interfaces;
+using CleanArchitecture.Domain.Entities;
 using CleanArchitecture.Domain.Interface;
 using System;
 using System.Collections.Generic;

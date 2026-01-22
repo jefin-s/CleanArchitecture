@@ -1,9 +1,9 @@
-﻿    using CleanArchitecture.Application.Services;
-    using CleanArchitecture.Domain.Entities;
-    using Microsoft.AspNetCore.Http;
-    using Microsoft.AspNetCore.Mvc;
+﻿using CleanArchitecture.Application.Interfaces;
+using CleanArchitecture.Domain.Entities;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
 
-    namespace CleanArchitectureAPI.Controllers
+namespace CleanArchitectureAPI.Controllers
     {
         [Route("api/[controller]")]
         [ApiController]

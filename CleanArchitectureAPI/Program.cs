@@ -3,6 +3,7 @@ using CleanArchitecture.Infrastructure.Data;
 using CleanArchitecture.Domain.Interface;
 using CleanArchitecture.Infrastructure.Repositories;
 using CleanArchitecture.Application.Services;
+using CleanArchitecture.Application.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
