@@ -11,5 +11,8 @@ namespace CleanArchitecture.Application.Services
     { 
         List<Blog> GetAllItem();
         void AddItem(Blog blog);
+        Blog GetbyBlogId(int blogId);
+        void UpdateBlog(int id, Blog updateblog);
+        void DeleteBlog(int id);
     }
 }

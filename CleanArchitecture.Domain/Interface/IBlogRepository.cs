@@ -13,6 +13,11 @@ namespace CleanArchitecture.Domain.Interface
        
         List<Blog> GetAllItem();
         void AddItem(Blog blog);
+        Blog getBlogbyId(int id);
+
+        void update(Blog Updateblog);
+        void delete(Blog deleteblog);
+
         
     }
 }

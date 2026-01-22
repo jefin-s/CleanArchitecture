@@ -19,9 +19,4 @@
     <ProjectReference Include="..\CleanArchitecture.Domain\CleanArchitecture.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Interfaces\REPO\" />
-    <Folder Include="Interfaces\Sevice\" />
-  </ItemGroup>
-
 </Project>

@@ -25,5 +25,35 @@ namespace CleanArchitecture.Application.Services
 
 
         }
+        public Blog GetbyBlogId(int id)
+        {
+            var blog = _blogRepository.getBlogbyId(id);
+            if (blog==null)
+            {
+                throw new Exception("item not found");
+            }
+            return blog;
+        }
+        public void UpdateBlog(int id,Blog updateblog)
+        {
+            var existing = _blogRepository.getBlogbyId(id);
+            if (existing==null)
+            {
+                throw new Exception("Item is not found");
+            }
+            existing.Title = updateblog.Title;
+            existing.Content = updateblog.Content;
+            existing.Imageurl = updateblog.Imageurl;
+            _blogRepository.update(existing);
+
+        }
+        public void DeleteBlog(int id) { 
+             var blog=_blogRepository.getBlogbyId(id);
+            if (blog == null)
+            {
+                throw new Exception("Item is not found");
+            }
+            _blogRepository.delete(blog);
+        }
     }
 }
